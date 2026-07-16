@@ -1,9 +1,15 @@
 import type { Metadata } from "next";
+import { Footer } from "@/components/layout/Footer";
+import { Navbar } from "@/components/layout/Navbar";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Nammo House of Creations",
-  description: "Portfolio website for Nammo House of Creations.",
+  title: {
+    default: "Nammo House of Creations",
+    template: "%s | Nammo House of Creations",
+  },
+  description:
+    "A multidisciplinary studio for interiors, architecture, museum curation, and light manufacturing.",
 };
 
 export default function RootLayout({
@@ -13,7 +19,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body className="min-h-screen">
+        <Navbar />
+        {children}
+        <Footer />
+      </body>
     </html>
   );
 }
