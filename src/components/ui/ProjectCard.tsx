@@ -13,7 +13,7 @@ export function ProjectCard({ project }: ProjectCardProps) {
         <p className="mt-5 text-xs tracking-[0.18em] text-accent uppercase">
           {project.label} · {project.category}
         </p>
-        <h3 className="mt-3 font-serif text-3xl text-text-primary group-hover:text-accent">
+        <h3 className="royal-heading mt-3 font-serif text-3xl transition-colors group-hover:text-accent-bright">
           {project.title}
         </h3>
         <p className="mt-3 leading-7 text-text-secondary">

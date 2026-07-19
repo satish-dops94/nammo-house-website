@@ -1,14 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0d0d0d;
-  --surface: #151515;
-  --surface-soft: #1f1f1f;
-  --text-primary: #f5f1e8;
-  --text-secondary: #b8b0a3;
-  --accent: #c8a96a;
-  --accent-soft: #8d7447;
-  --border: rgba(200, 169, 106, 0.25);
+  --background: #070706;
+  --surface: #10100f;
+  --surface-soft: #191713;
+  --text-primary: #fffaf0;
+  --text-secondary: #d1c7b7;
+  --accent: #d9aa4f;
+  --accent-bright: #f1c56d;
+  --accent-soft: #a67529;
+  --border: rgba(217, 170, 79, 0.42);
 }
 
 @theme inline {
@@ -18,6 +19,7 @@
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
   --color-accent: var(--accent);
+  --color-accent-bright: var(--accent-bright);
   --color-accent-soft: var(--accent-soft);
   --color-border: var(--border);
   --font-sans: Arial, Helvetica, sans-serif;
@@ -33,10 +35,19 @@ html {
 }
 
 body {
-  background: var(--background);
+  background:
+    radial-gradient(circle at 50% -20%, rgba(217, 170, 79, 0.09), transparent 35rem),
+    var(--background);
   color: var(--text-primary);
   font-family: Arial, Helvetica, sans-serif;
   margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  letter-spacing: 0.015em;
+  text-wrap: balance;
 }
 
 a {
@@ -50,8 +61,158 @@ a {
 }
 
 .eyebrow {
-  color: var(--accent);
+  color: var(--accent-bright);
   font-size: 0.75rem;
-  letter-spacing: 0.2em;
+  font-weight: 600;
+  letter-spacing: 0.24em;
+  text-shadow: 0 0 24px rgba(217, 170, 79, 0.25);
   text-transform: uppercase;
+}
+
+.royal-heading {
+  color: var(--text-primary);
+  text-shadow: 0 2px 24px rgba(0, 0, 0, 0.75);
+}
+
+.gold-heading {
+  background: linear-gradient(110deg, #9e6a24 0%, #f4cd7a 42%, #c89238 78%, #f0c36a 100%);
+  background-clip: text;
+  color: transparent;
+  -webkit-background-clip: text;
+  filter: drop-shadow(0 4px 20px rgba(190, 130, 35, 0.12));
+}
+
+.brand-lockup {
+  align-items: center;
+  display: inline-flex;
+  flex-shrink: 0;
+  gap: 0.72rem;
+}
+
+.brand-monogram {
+  align-items: center;
+  background: radial-gradient(circle, rgba(217, 170, 79, 0.12), transparent 68%);
+  border: 1px solid rgba(241, 197, 109, 0.8);
+  border-radius: 999px;
+  color: var(--accent-bright);
+  display: inline-flex;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2rem;
+  font-style: italic;
+  height: 3.2rem;
+  justify-content: center;
+  line-height: 1;
+  position: relative;
+  text-shadow: 0 0 20px rgba(217, 170, 79, 0.45);
+  transform: rotate(-7deg);
+  transition: border-color 180ms ease, transform 180ms ease;
+  width: 3.2rem;
+}
+
+.brand-monogram::before,
+.brand-monogram::after {
+  background: var(--accent);
+  content: "";
+  height: 1px;
+  opacity: 0.65;
+  position: absolute;
+  width: 0.8rem;
+}
+
+.brand-monogram::before {
+  left: -0.45rem;
+  top: 0.72rem;
+  transform: rotate(50deg);
+}
+
+.brand-monogram::after {
+  bottom: 0.72rem;
+  right: -0.45rem;
+  transform: rotate(50deg);
+}
+
+.brand-lockup:hover .brand-monogram {
+  border-color: var(--accent-bright);
+  transform: rotate(0deg) scale(1.03);
+}
+
+.brand-wording {
+  display: flex;
+  flex-direction: column;
+}
+
+.brand-name {
+  background: linear-gradient(100deg, #a9742b, #f1c56d 48%, #b9822e);
+  background-clip: text;
+  color: transparent;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.42rem;
+  letter-spacing: 0.22em;
+  line-height: 1;
+  text-transform: uppercase;
+  -webkit-background-clip: text;
+}
+
+.brand-subtitle {
+  color: #c99b48;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 0.52rem;
+  letter-spacing: 0.29em;
+  margin-top: 0.42rem;
+  text-transform: uppercase;
+}
+
+.brand-monogram-compact {
+  font-size: 1.55rem;
+  height: 2.55rem;
+  width: 2.55rem;
+}
+
+.brand-name-compact {
+  font-size: 1.15rem;
+}
+
+.nav-link {
+  color: var(--text-secondary);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  position: relative;
+  text-transform: uppercase;
+  transition: color 180ms ease;
+}
+
+.nav-link::after {
+  background: var(--accent);
+  bottom: -0.55rem;
+  content: "";
+  height: 1px;
+  left: 50%;
+  position: absolute;
+  transform: translateX(-50%) scaleX(0);
+  transition: transform 180ms ease;
+  width: 100%;
+}
+
+.nav-link:hover {
+  color: var(--accent-bright);
+}
+
+.nav-link:hover::after {
+  transform: translateX(-50%) scaleX(1);
+}
+
+@media (max-width: 420px) {
+  .brand-name {
+    font-size: 1.02rem;
+  }
+
+  .brand-subtitle {
+    font-size: 0.42rem;
+  }
+
+  .brand-monogram {
+    font-size: 1.35rem;
+    height: 2.4rem;
+    width: 2.4rem;
+  }
 }

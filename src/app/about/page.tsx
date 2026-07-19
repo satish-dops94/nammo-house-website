@@ -25,7 +25,7 @@ export default function AboutPage() {
         <Container className="grid gap-14 lg:grid-cols-2">
           <div>
             <p className="eyebrow">Our mission</p>
-            <p className="mt-5 font-serif text-4xl leading-tight">
+            <p className="royal-heading mt-5 font-serif text-4xl leading-tight">
               To shape clear, resonant experiences through craft, curiosity,
               and close attention to detail.
             </p>
@@ -33,7 +33,7 @@ export default function AboutPage() {
           <div className="grid gap-4 sm:grid-cols-2">
             {services.map((service) => (
               <div key={service.slug} className="border border-border bg-surface p-6">
-                <h2 className="font-serif text-2xl">{service.title}</h2>
+                <h2 className="gold-heading font-serif text-2xl">{service.title}</h2>
                 <p className="mt-3 text-sm leading-6 text-text-secondary">
                   {service.description}
                 </p>
@@ -45,7 +45,7 @@ export default function AboutPage() {
       <section className="border-y border-border bg-surface py-24">
         <Container>
           <p className="eyebrow">Looking forward</p>
-          <h2 className="mt-5 max-w-4xl font-serif text-4xl leading-tight md:text-6xl">
+          <h2 className="gold-heading mt-5 max-w-4xl font-serif text-4xl leading-tight md:text-6xl">
             A growing studio archive, shaped project by project and idea by idea.
           </h2>
           <p className="mt-6 max-w-2xl leading-8 text-text-secondary">

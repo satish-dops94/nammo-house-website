@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { navigation } from "@/data/navigation";
+import { BrandMark } from "@/components/layout/BrandMark";
 import { Container } from "@/components/ui/Container";
 
 export function Footer() {
@@ -7,7 +8,7 @@ export function Footer() {
     <footer className="border-t border-border py-12">
       <Container className="grid gap-10 md:grid-cols-[1fr_auto] md:items-end">
         <div>
-          <p className="font-serif text-2xl">Nammo House of Creations</p>
+          <BrandMark compact />
           <p className="mt-3 max-w-md text-sm leading-6 text-text-secondary">
             A multidisciplinary creative studio shaping spaces, objects, and
             cultural experiences.

@@ -34,7 +34,7 @@ export default async function ServiceDetailPage({
       <section className="border-b border-border py-24 md:py-36">
         <Container>
           <p className="eyebrow">Service</p>
-          <h1 className="mt-5 max-w-5xl font-serif text-5xl leading-tight md:text-8xl">
+          <h1 className="gold-heading mt-5 max-w-5xl font-serif text-5xl leading-tight md:text-8xl">
             {service.title}
           </h1>
           <p className="mt-8 max-w-2xl text-lg leading-8 text-text-secondary">
@@ -46,7 +46,7 @@ export default async function ServiceDetailPage({
         <Container className="grid gap-12 lg:grid-cols-2">
           <div>
             <p className="eyebrow">Areas of focus</p>
-            <h2 className="mt-5 font-serif text-4xl md:text-6xl">
+            <h2 className="royal-heading mt-5 font-serif text-4xl md:text-6xl">
               Thoughtful support from first idea to fine detail.
             </h2>
           </div>

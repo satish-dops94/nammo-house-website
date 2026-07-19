@@ -35,7 +35,7 @@ export default async function ProjectDetailPage({
           <p className="eyebrow">
             {project.label} · {project.category}
           </p>
-          <h1 className="mt-5 max-w-5xl font-serif text-5xl leading-tight md:text-8xl">
+          <h1 className="gold-heading mt-5 max-w-5xl font-serif text-5xl leading-tight md:text-8xl">
             {project.title}
           </h1>
           <p className="mt-8 max-w-2xl text-lg leading-8 text-text-secondary">
@@ -66,7 +66,7 @@ export default async function ProjectDetailPage({
               ["Outcome & vision", "How the idea could evolve through detailing and collaboration."],
             ].map(([title, copy]) => (
               <div key={title} className="border-t border-border pt-5">
-                <h2 className="font-serif text-2xl">{title}</h2>
+                <h2 className="gold-heading font-serif text-2xl">{title}</h2>
                 <p className="mt-3 leading-7 text-text-secondary">{copy}</p>
               </div>
             ))}

@@ -7,7 +7,7 @@ export function AboutPreview() {
       <Container className="grid gap-10 lg:grid-cols-[0.7fr_1.3fr]">
         <p className="eyebrow">The studio</p>
         <div>
-          <p className="font-serif text-4xl leading-tight md:text-6xl">
+          <p className="royal-heading font-serif text-4xl leading-tight md:text-6xl">
             We create environments that connect space, material, story, and
             human experience.
           </p>

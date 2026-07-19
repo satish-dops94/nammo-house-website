@@ -12,7 +12,7 @@ export function SectionHeading({
   return (
     <div className="max-w-3xl">
       {eyebrow ? <p className="eyebrow">{eyebrow}</p> : null}
-      <h2 className="mt-4 font-serif text-4xl leading-tight text-text-primary md:text-6xl">
+      <h2 className="gold-heading mt-4 font-serif text-4xl leading-tight md:text-6xl">
         {title}
       </h2>
       {description ? (

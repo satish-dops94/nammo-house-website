@@ -6,7 +6,7 @@ export function PhilosophySection() {
       <Container className="grid gap-8 md:grid-cols-2 md:items-end">
         <div>
           <p className="eyebrow">Design philosophy</p>
-          <h2 className="mt-5 font-serif text-5xl leading-tight md:text-7xl">
+          <h2 className="gold-heading mt-5 font-serif text-5xl leading-tight md:text-7xl">
             Experiences, not just spaces.
           </h2>
         </div>
