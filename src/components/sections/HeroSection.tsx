@@ -3,7 +3,7 @@ import { Container } from "@/components/ui/Container";
 
 export function HeroSection() {
   return (
-    <section className="relative flex min-h-[calc(100vh-6rem)] items-center overflow-hidden border-b border-border py-24">
+    <section className="relative flex min-h-[calc(100vh-7rem)] items-center overflow-hidden border-b border-border py-24">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_42%,rgba(217,170,79,0.18),transparent_22%),linear-gradient(105deg,#070706_15%,#15120d_58%,#080807)]" />
       <div className="absolute -right-[8%] top-[8%] h-[84%] w-[48%] skew-x-[-14deg] border-l border-accent/35 bg-[linear-gradient(135deg,rgba(217,170,79,0.08),transparent_45%)]" />
       <div className="absolute right-[12%] top-[15%] h-[65%] w-px rotate-[28deg] bg-accent/55" />
