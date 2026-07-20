@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { joinClasses } from "@/lib/utils";
 
@@ -11,17 +12,19 @@ export function BrandMark({ className, compact = false }: BrandMarkProps) {
     <Link
       href="/"
       aria-label="Nammo House of Creations home"
-      className={joinClasses("brand-lockup group", className)}
+      className={joinClasses("block shrink-0", className)}
     >
-      <span className={joinClasses("brand-monogram", compact && "brand-monogram-compact")}>
-        N
-      </span>
-      <span className="brand-wording">
-        <span className={joinClasses("brand-name", compact && "brand-name-compact")}>
-          Nammo
-        </span>
-        <span className="brand-subtitle">House of Creations</span>
-      </span>
+      <Image
+        src="/images/brand/nammo-logo-transparent.png"
+        alt="Nammo House of Creations"
+        width={1962}
+        height={801}
+        sizes={compact ? "190px" : "(max-width: 420px) 170px, 230px"}
+        className={joinClasses(
+          "h-auto w-[170px] object-contain sm:w-[230px]",
+          compact && "w-[190px] sm:w-[190px]",
+        )}
+      />
     </Link>
   );
 }

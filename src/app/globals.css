@@ -82,96 +82,6 @@ a {
   filter: drop-shadow(0 4px 20px rgba(190, 130, 35, 0.12));
 }
 
-.brand-lockup {
-  align-items: center;
-  display: inline-flex;
-  flex-shrink: 0;
-  gap: 0.72rem;
-}
-
-.brand-monogram {
-  align-items: center;
-  background: radial-gradient(circle, rgba(217, 170, 79, 0.12), transparent 68%);
-  border: 1px solid rgba(241, 197, 109, 0.8);
-  border-radius: 999px;
-  color: var(--accent-bright);
-  display: inline-flex;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 2rem;
-  font-style: italic;
-  height: 3.2rem;
-  justify-content: center;
-  line-height: 1;
-  position: relative;
-  text-shadow: 0 0 20px rgba(217, 170, 79, 0.45);
-  transform: rotate(-7deg);
-  transition: border-color 180ms ease, transform 180ms ease;
-  width: 3.2rem;
-}
-
-.brand-monogram::before,
-.brand-monogram::after {
-  background: var(--accent);
-  content: "";
-  height: 1px;
-  opacity: 0.65;
-  position: absolute;
-  width: 0.8rem;
-}
-
-.brand-monogram::before {
-  left: -0.45rem;
-  top: 0.72rem;
-  transform: rotate(50deg);
-}
-
-.brand-monogram::after {
-  bottom: 0.72rem;
-  right: -0.45rem;
-  transform: rotate(50deg);
-}
-
-.brand-lockup:hover .brand-monogram {
-  border-color: var(--accent-bright);
-  transform: rotate(0deg) scale(1.03);
-}
-
-.brand-wording {
-  display: flex;
-  flex-direction: column;
-}
-
-.brand-name {
-  background: linear-gradient(100deg, #a9742b, #f1c56d 48%, #b9822e);
-  background-clip: text;
-  color: transparent;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 1.42rem;
-  letter-spacing: 0.22em;
-  line-height: 1;
-  text-transform: uppercase;
-  -webkit-background-clip: text;
-}
-
-.brand-subtitle {
-  color: #c99b48;
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: 0.52rem;
-  letter-spacing: 0.29em;
-  margin-top: 0.42rem;
-  text-transform: uppercase;
-}
-
-.brand-monogram-compact {
-  font-size: 1.55rem;
-  height: 2.55rem;
-  width: 2.55rem;
-}
-
-.brand-name-compact {
-  font-size: 1.15rem;
-}
-
 .nav-link {
   color: var(--text-secondary);
   font-size: 0.7rem;
@@ -199,20 +109,4 @@ a {
 
 .nav-link:hover::after {
   transform: translateX(-50%) scaleX(1);
-}
-
-@media (max-width: 420px) {
-  .brand-name {
-    font-size: 1.02rem;
-  }
-
-  .brand-subtitle {
-    font-size: 0.42rem;
-  }
-
-  .brand-monogram {
-    font-size: 1.35rem;
-    height: 2.4rem;
-    width: 2.4rem;
-  }
 }
