@@ -5,7 +5,9 @@ import { Container } from "@/components/ui/Container";
 import { getService, services } from "@/data/services";
 
 export function generateStaticParams() {
-  return services.map((service) => ({ slug: service.slug }));
+  return services
+    .filter((service) => service.slug !== "interior-design")
+    .map((service) => ({ slug: service.slug }));
 }
 
 export async function generateMetadata({
