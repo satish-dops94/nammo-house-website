@@ -13,29 +13,29 @@ const designAreas = [
     number: "01",
     title: "Residential Interiors",
     copy: "Homes planned around everyday rituals, personal expression, comfort, and the changing needs of the people who inhabit them.",
-    image: "/images/services/interior-design/residential.jpg",
-    alt: "Warm, light-filled contemporary living room used as an editorial reference",
+    image: "/images/home/indian-residence-living.webp",
+    alt: "Warm compact Indian apartment living room concept",
   },
   {
     number: "02",
     title: "Commercial & Workplace Interiors",
     copy: "Purposeful environments that bring together brand identity, intuitive movement, operational clarity, and a welcoming human scale.",
-    image: "/images/services/interior-design/commercial.jpg",
-    alt: "Bright contemporary shared interior used as an editorial reference",
+    image: "/images/home/corporate-workplace.webp",
+    alt: "Contemporary Indian corporate workplace concept",
   },
   {
     number: "03",
     title: "Interior Styling & Decoration",
     copy: "A considered layer of furniture, textiles, lighting, art, objects, and colour that gives a space its atmosphere and character.",
-    image: "/images/services/interior-design/styling.jpg",
-    alt: "Light interior with curated furniture and artwork used as an editorial reference",
+    image: "/images/home/indian-residence-dining.webp",
+    alt: "Compact Indian apartment dining and styling concept",
   },
   {
     number: "04",
     title: "Bespoke Interior Elements",
     copy: "Custom furniture, built-ins, display pieces, and crafted details developed in conversation with the architecture around them.",
-    image: "/images/services/interior-design/bespoke.jpg",
-    alt: "Contemporary interior with custom timber elements used as an editorial reference",
+    image: "/images/home/retail-boutique.webp",
+    alt: "Indian boutique interior with custom timber display elements",
   },
 ];
 
@@ -50,20 +50,20 @@ const studies = [
   {
     label: "Concept study · Residential",
     title: "A home organised around light and pause",
-    image: "/images/services/interior-design/hero.jpg",
-    alt: "Warm minimalist living room used as a concept reference",
+    image: "/images/home/indian-residence-living.webp",
+    alt: "Warm Indian apartment living room concept study",
   },
   {
     label: "Concept study · Material language",
     title: "Timber, brushed metal, linen, and quiet colour",
-    image: "/images/services/interior-design/materials.jpg",
-    alt: "Layered interior material and furniture palette used as a concept reference",
+    image: "/images/home/corporate-meeting.webp",
+    alt: "Material-led Indian meeting room concept study",
   },
   {
-    label: "Concept study · Personal space",
-    title: "A restful room shaped by proportion and texture",
-    image: "/images/services/interior-design/study.jpg",
-    alt: "Warm contemporary bedroom used as a concept reference",
+    label: "Concept study · Commercial",
+    title: "A neighbourhood shop shaped by material and rhythm",
+    image: "/images/home/retail-boutique.webp",
+    alt: "Compact Indian retail boutique concept study",
   },
 ];
 
@@ -72,8 +72,8 @@ export default function InteriorDesignPage() {
     <main className="bg-[#f3eee4] text-[#29251f]">
       <section className="relative isolate min-h-[calc(100svh-7rem)] overflow-hidden">
         <Image
-          src="/images/services/interior-design/hero.jpg"
-          alt="Warm minimalist living space with natural materials"
+          src="/images/home/indian-residence-living.webp"
+          alt="Warm compact Indian apartment living room"
           fill
           preload
           sizes="100vw"
@@ -109,9 +109,6 @@ export default function InteriorDesignPage() {
             </div>
           </div>
         </div>
-        <p className="absolute bottom-5 right-6 text-[0.65rem] tracking-[0.12em] text-white/75 uppercase lg:right-10">
-          Editorial reference image · Not a Nammo project
-        </p>
       </section>
 
       <section className="px-6 py-24 lg:px-10 lg:py-36">
@@ -176,9 +173,6 @@ export default function InteriorDesignPage() {
                     sizes="(max-width: 1024px) 100vw, 58vw"
                     className="object-cover transition-transform duration-700 hover:scale-[1.025]"
                   />
-                  <span className="absolute bottom-4 left-4 bg-[#f3eee4]/95 px-3 py-2 text-[0.6rem] tracking-[0.12em] text-[#6a5c4d] uppercase">
-                    Editorial reference · Not project photography
-                  </span>
                 </div>
                 <div
                   className={`lg:col-span-4 ${index % 2 ? "lg:col-start-1 lg:row-start-1" : "lg:col-start-9"}`}
@@ -227,7 +221,7 @@ export default function InteriorDesignPage() {
           <div className="relative min-h-[34rem]">
             <div className="absolute left-0 top-0 h-[64%] w-[72%] overflow-hidden">
               <Image
-                src="/images/services/interior-design/materials.jpg"
+                src="/images/home/indian-residence-dining.webp"
                 alt="Warm interior palette with timber and crafted details"
                 fill
                 sizes="(max-width: 1024px) 70vw, 32vw"
@@ -236,7 +230,7 @@ export default function InteriorDesignPage() {
             </div>
             <div className="absolute bottom-0 right-0 h-[55%] w-[58%] overflow-hidden border-[10px] border-[#d9cbb7]">
               <Image
-                src="/images/services/interior-design/bespoke.jpg"
+                src="/images/home/corporate-meeting.webp"
                 alt="Close view of timber, stone, and furniture forms"
                 fill
                 sizes="(max-width: 1024px) 55vw, 26vw"
@@ -262,9 +256,6 @@ export default function InteriorDesignPage() {
               proportion, joinery, or the hand of a maker rather than as motif
               alone.
             </p>
-            <p className="mt-6 text-xs tracking-[0.12em] text-[#756553] uppercase">
-              Editorial imagery · Material reference only
-            </p>
           </div>
         </div>
       </section>
@@ -279,8 +270,8 @@ export default function InteriorDesignPage() {
               An evolving interior point of view.
             </h2>
             <p className="mt-7 max-w-2xl text-lg leading-8 text-[#62584d]">
-              These are visual concept directions and editorial references.
-              They are not presented as completed Nammo commissions.
+              Early spatial studies exploring how Nammo&apos;s interior language
+              can respond to homes, workplaces, and commercial environments.
             </p>
           </div>
           <div className="mt-16 grid gap-12 md:grid-cols-12">
