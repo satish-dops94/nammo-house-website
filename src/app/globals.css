@@ -125,3 +125,75 @@ a {
 .nav-link:hover::after {
   transform: translateX(-50%) scaleX(1);
 }
+
+@keyframes home-hero-drift {
+  from {
+    transform: scale(1.015) translate3d(0, 0, 0);
+  }
+  to {
+    transform: scale(1.045) translate3d(-0.6%, -0.35%, 0);
+  }
+}
+
+@keyframes home-hero-float {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0);
+  }
+}
+
+@keyframes home-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes home-reveal {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.home-hero-drift {
+  animation: home-hero-drift 18s ease-in-out infinite alternate;
+}
+
+.home-hero-float {
+  animation: home-hero-float 8s ease-in-out infinite;
+}
+
+.home-marquee {
+  animation: home-marquee 34s linear infinite;
+}
+
+.home-reveal {
+  animation: home-reveal 700ms ease-out both;
+}
+
+.home-reveal-delay {
+  animation-delay: 160ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-drift,
+  .home-hero-float,
+  .home-marquee,
+  .home-reveal {
+    animation: none;
+  }
+
+  * {
+    scroll-behavior: auto !important;
+  }
+}
