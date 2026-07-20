@@ -4,24 +4,39 @@
   --background: #070706;
   --surface: #10100f;
   --surface-soft: #191713;
+  --surface-elevated: #24211e;
   --text-primary: #fffaf0;
   --text-secondary: #d1c7b7;
+  --text-muted: #8f887d;
   --accent: #d9aa4f;
   --accent-bright: #f1c56d;
   --accent-soft: #a67529;
+  --accent-champagne: #d3ba8a;
+  --accent-stone: #9b9388;
+  --accent-burgundy: #6b3738;
+  --accent-metal: #6f746f;
   --border: rgba(217, 170, 79, 0.42);
+  --border-soft: rgba(211, 186, 138, 0.18);
+  --shadow-deep: 0 30px 80px rgba(0, 0, 0, 0.42);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-surface: var(--surface);
   --color-surface-soft: var(--surface-soft);
+  --color-surface-elevated: var(--surface-elevated);
   --color-text-primary: var(--text-primary);
   --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
   --color-accent: var(--accent);
   --color-accent-bright: var(--accent-bright);
   --color-accent-soft: var(--accent-soft);
+  --color-accent-champagne: var(--accent-champagne);
+  --color-accent-stone: var(--accent-stone);
+  --color-accent-burgundy: var(--accent-burgundy);
+  --color-accent-metal: var(--accent-metal);
   --color-border: var(--border);
+  --color-border-soft: var(--border-soft);
   --font-sans: Arial, Helvetica, sans-serif;
   --font-serif: Georgia, "Times New Roman", serif;
 }
